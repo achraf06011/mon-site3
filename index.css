@@ -1,0 +1,140 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f172a, #1e3a8a, #2563eb);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  color: #ffffff;
+  position: relative;
+}
+
+.container {
+  width: 100%;
+  max-width: 1100px;
+  padding: 20px;
+  position: relative;
+  z-index: 2;
+}
+
+.card {
+  max-width: 650px;
+  margin: auto;
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 24px;
+  padding: 50px 40px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+  text-align: center;
+}
+
+.badge {
+  display: inline-block;
+  margin-bottom: 18px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.18);
+  font-size: 14px;
+  letter-spacing: 0.5px;
+}
+
+h1 {
+  font-size: 48px;
+  margin-bottom: 18px;
+  line-height: 1.2;
+}
+
+p {
+  font-size: 18px;
+  line-height: 1.7;
+  color: #e5e7eb;
+  margin-bottom: 30px;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  text-decoration: none;
+  padding: 14px 28px;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+.btn-primary {
+  background: #ffffff;
+  color: #1d4ed8;
+}
+
+.btn-primary:hover {
+  background: #dbeafe;
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  background: transparent;
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.12);
+  transform: translateY(-2px);
+}
+
+.background-shape {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(10px);
+  opacity: 0.35;
+  z-index: 1;
+}
+
+.shape-1 {
+  width: 260px;
+  height: 260px;
+  background: #60a5fa;
+  top: 8%;
+  left: 8%;
+}
+
+.shape-2 {
+  width: 320px;
+  height: 320px;
+  background: #93c5fd;
+  bottom: 5%;
+  right: 8%;
+}
+
+@media (max-width: 768px) {
+  .card {
+    padding: 35px 25px;
+  }
+
+  h1 {
+    font-size: 34px;
+  }
+
+  p {
+    font-size: 16px;
+  }
+
+  .btn {
+    width: 100%;
+    text-align: center;
+  }
+}
